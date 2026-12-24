@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <link rel="icon" href="data:,">
+  <title>Valerio & Ama · Sri Lanka</title>
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Il viaggio di Valerio e Ama in Sri Lanka, da giocare.">
+  <script type="module" crossorigin src="./assets/index-BSf7VuIf.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BxFMWTxF.css">
+</head>
+<body>
+  <main id="copertina" hidden>
+    <button class="schermo" aria-label="Schermo intero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button>
+    <button class="suono" aria-label="Audio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path fill="currentColor" d="M3 9h4l5-4v14l-5-4H3Z"/><path class="onde" d="M16 9q3 3 0 6m3-9q5 6 0 12"/></svg></button>
+    <div class="titolo">
+      <div>Valerio <i>&amp;</i> Ama</div>
+      <h1>Sri Lanka</h1>
+      <div class="rotta">Roma <svg viewBox="0 0 124 23" aria-hidden="true"><path d="M1 12h45m31 0h46" stroke="currentColor" stroke-width="2" stroke-dasharray="4 5"/><path fill="currentColor" d="M76 12q-1-2-5-2h-6L57 1h-3l4 9-7 1-3-3h-2l1 4-1 4h2l3-3 7 1-4 8h3l8-8h6q4 0 5-2"/></svg> Colombo</div>
+    </div>
+    <div class="parti">
+      <button id="inizio"><span>Inizia il viaggio</span> <b aria-hidden="true">→</b></button>
+      <button id="nuova" hidden>Inizia nuova partita</button>
+      <button id="tappe" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M2 5l7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17m6-14v17"/></svg>Tappe</button>
+    </div>
+  </main>
+  <header>
+    <button id="mission" type="button" aria-label="Scegli una scena" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5Z"/></svg>
+      <span><small>VALERIO & AMA</small><strong id="goal">Viaggio in Sri Lanka</strong></span>
+    </button>
+    <button id="swap" aria-label="Cambia personaggio"><span>⇄</span> <b>Valerio</b></button>
+    <button id="sound" class="suono" aria-label="Audio">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path fill="currentColor" d="M3 9h4l5-4v14l-5-4H3Z"/><path class="onde" d="M16 9q3 3 0 6m3-9q5 6 0 12"/></svg>
+    </button>
+    <button class="schermo" aria-label="Schermo intero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button>
+  </header>
+  <dialog id="capitoli" aria-label="Tappe del viaggio">
+    <small>VALERIO & AMA</small>
+    <button aria-label="Chiudi">×</button>
+    <h2>Tappe del viaggio</h2>
+    <nav></nav>
+    <p>Ogni tappa riparte dall’inizio.</p>
+    <div class="guida"><kbd>WASD</kbd> Cammina <kbd>E</kbd> Interagisci <kbd>C</kbd> Cambia<br>Trascina per guardarti intorno. <kbd>R</kbd> Centra la vista. <kbd>F</kbd> Schermo intero.</div>
+    <div class="guida ps5"><i class="ps levasx"></i> Cammina <i class="ps croce"></i> Interagisci <i class="ps triangolo"></i> Cambia<br><i class="ps levadx"></i> Guarda <i class="ps r3"></i> Centra <i class="ps create"></i> Audio <i class="ps touchpad"></i> Schermo intero</div>
+    <div class="guida touch">Muovi il joystick per camminare. Trascina lo sfondo per guardarti intorno.</div>
+  </dialog>
+  <div id="stick"><div></div></div>
+  <aside><span class="tastiera"><kbd>WASD</kbd> Cammina <kbd>Trascina</kbd> Guarda <kbd>E</kbd> Interagisci <kbd>C</kbd> Cambia</span><span class="comandi-ps5"><i class="ps levasx"></i> Cammina <i class="ps levadx"></i> Guarda <i class="ps croce"></i> Interagisci <i class="ps triangolo"></i> Cambia</span><span class="attiva-ps5">Premi <i class="ps croce"></i> per attivare il controller</span></aside>
+  <button hidden id="action"></button>
+  <button hidden id="talk"><small></small><div></div><span><kbd>E</kbd><i class="ps croce"></i> ›</span></button>
+  <section id="console"><div id="voce"></div><div id="comandi"></div></section>
+  <div id="rotta" hidden><span>➤</span> <b></b></div>
+  <section id="finale" hidden>
+    <figure><img alt="Il brindisi di Valerio e Ama al tramonto"><figcaption>Colombo · Blue Orbit</figcaption></figure>
+    <div><small>Fine della prima parte</small><h2>A noi due!</h2><div id="saluti"></div></div>
+  </section>
+</body>
+</html>
